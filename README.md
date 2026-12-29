@@ -25,6 +25,7 @@ I'm an **AI/ML and full-stack developer** from Gujarat, India. I design, build a
 
 ## Where I've worked
 
-- **ModelsLab:** AI/ML Developer Intern, February 2026 to now
+- **Ellynt AI:** Junior AI Engineer, October 2026 to now
+- **ModelsLab:** AI/ML Developer Intern, February to October 2026
 - **Zidio Development:** Data Science Intern, June to September 2025
 - **TatvaSoft:** .NET Developer Intern, May to June 2025
