@@ -30,19 +30,19 @@ I'm an **AI/ML and full-stack developer** from Gujarat, India. I design, build a
 - **Zidio Development:** Data Science & Analytics Intern, June to September 2025
 - **TatvaSoft:** .NET Developer Intern, May to June 2025
 
-### Short internships
+## Short internships
 
-Training programmes in 2025, some taken side by side.
+Training programmes I took in 2025 to learn each field, some side by side.
 
-| Company | Role | When | What I did |
+| Field | Company and role | When | What I worked on |
 | --- | --- | --- | --- |
-| **Infotact Solutions** | Data Associate, Data Science & ML | Aug to Oct 2025 | |
-| **Coding Samurai** | Machine Learning Intern | Jul to Aug 2025 | |
-| **Codveda Technologies** | Machine Learning Intern | Jul 2025 | |
-| **Cognifyz Technologies** 🏅 | Power BI Intern | Jun to Jul 2025 | Power BI dashboards from survey data on saving and investing |
-| **SaiKet Systems** | Data Analysis Intern | Jun to Jul 2025 | Cleaned telecom customer data and trained a model to predict who leaves |
-| **Oasis Infobyte** | Python Programming Intern | Jun 2025 | |
-| **Prodigy InfoTech** 🏅 | Data Science Intern | May to Jun 2025 | Cleaned and charted [population](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_01), [Titanic](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_02) and [tweet sentiment](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_04) data |
-| **BrainyBeam Info-Tech** 🏅 | Data Science & Machine Learning Intern | May to Jun 2025 | Scaled sales data, flattened nested JSON and built custom Matplotlib charts |
+| **Data science and ML** | Infotact Solutions, Data Associate | Aug to Oct 2025 | Preparing data, exploring it and building models, fully remote |
+| **Machine learning** | Coding Samurai, Machine Learning Intern | Jul to Aug 2025 | Hands-on machine learning projects in a four-week programme |
+| **Machine learning** | Codveda Technologies, Machine Learning Intern | Jul 2025 | Data analysis, model development and tuning |
+| **Business intelligence** | Cognifyz Technologies, Power BI Intern 🏅 | Jun to Jul 2025 | Power BI dashboards from survey data on how people save and invest |
+| **Data analysis** | SaiKet Systems, Data Analysis Intern | Jun to Jul 2025 | Cleaned telecom customer data and trained a model to predict who leaves |
+| **Python programming** | Oasis Infobyte, Python Programming Intern | Jun 2025 | Hands-on Python tasks in a one-month programme |
+| **Data science** | Prodigy InfoTech, Data Science Intern 🏅 | May to Jun 2025 | Cleaned and charted [population](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_01), [Titanic](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_02) and [tweet sentiment](https://github.com/AISHWARYJHAVERI/PRODIGY_DS_04) data |
+| **Data science and ML** | BrainyBeam Info-Tech, Data Science & ML Intern 🏅 | May to Jun 2025 | Scaled sales data, flattened nested JSON and built Matplotlib charts |
 
 🏅 Completion certificate
